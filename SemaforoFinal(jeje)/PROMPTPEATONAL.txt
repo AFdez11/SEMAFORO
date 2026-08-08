@@ -1,0 +1,90 @@
+siempre el led rojo para los peatones estará al lado izquierdo de frente al peaton, okey?
+
+primero vamos con los semaforos de poste peatonales de las esquinas
+
+voy a usar nomenclaturas o siglas para diferencias las esquinas 
+
+P= poste N= numro R/V = color especifico B=break en el que está , ejemplo: P1RB2 poste 1 esta en rojo para el peaton que esta en el break del carril para poder pasar desde el poste 2 hasta el poste 1 primero debe quedarse en el break y ver dicho semaforo para poder pasar.
+
+
+Poste y pin
+
+Poste 1: arriba-izquierda
+
+para los peatones que vienen desde el poste 2 arriba-derecha (que están en el break de en medio) Pin rojo 46 P1RB2 Pin verde 47 P1VB2
+
+para los peatones que vienen desde el poste 3 abajo-izquierda (que están en el break de en medio para llegar al poste 1 arriba a la izquierda) Pin rojo 48 P1RB3 Pin verde 49 P1VB3
+
+
+Poste 2: arriba-derecha
+
+para los peatones que vienen desde el poste 1 arriba-izquierda (que están en el break de en medio) Pin rojo 50 P2RB1 Pin verde 51 P2VB1
+
+para los peatones que vienen desde el poste 4 abajo-derecha (que están en el break de en medio) Pin rojo 52 P2RB4 Pin verde 53 P2VB4
+
+
+Poste 3: abajo-izquierda
+
+para los peatones que vienen desde el poste 1 arriba-izquierda (que están en el break de en medio) Pin rojo 54 P3RB1 Pin verde 55 P3VB1
+
+para los peatones que vienen desde el poste 4 arriba-derecha (que están en el break de en medio) Pin rojo 56 P3RB4 Pin verde 57 P3VB1P
+
+
+Poste 4: abajo-derecha
+
+para los peatones que vienen desde el poste 2 arriba-derecha (que están en el break de en medio) Pin rojo 58 P4RB2 Pin verde 59 P4VB2
+
+para los peatones que vienen desde el poste 3 abajo-izquierda (que están en el break de en medio) Pin rojo 60 P4RB3 Pin verde 61 P4VB3
+
+
+Ahora seguimos con la lógica para los que están en el break usaremos una nomenclatura diferente: B1a2P1R break 1 a 2 perspectiva 1 y esta en rojo
+
+Break 1-2 vamos a dividirlos por lado el semáforo que ve uno u otro
+
+
+Break 1-2 Perspectiva desde el poste 1 arriba-izquierda pin rojo 62 B1a2P1R pin verde 63 B1a2P1V
+
+Break 1-2 Perspectiva desde el poste 2 arriba-derecha pin rojo 64 B1a2P2R pin verde 65 B1a2P2V
+
+
+
+Break 1-3 Perspectiva desde el poste 1 arriba-izquierda pin rojo 66 B1a3P1R pin verde 67 B1a3P1R
+
+Break 1-3 Perspectiva desde el poste 3 abajo-izquierda pin rojo 68 B1a3P3R pin verde 69 B1a3P3V
+
+
+
+Break 2-4 Perspectiva desde el poste 2 arriba-derecha pin rojo 1 B2a4P2R pin verde 2 B2a4P2V
+
+Break 2-4 Perspectiva desde el poste 4 abajo-izquierda pin rojo 3 B2a4P4R pin verde 4 B2a4P4V
+
+
+
+Break 3-4 Perspectiva desde el poste 3 abajo-derecha pin rojo 5 B3a4P3R pin verde 6 B3a4P3V
+
+Break 3-4 Perspectiva desde el poste 4 abajo-izquierda pin rojo 7 B3a4P4R pin verde 8 B3a4P4V
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
